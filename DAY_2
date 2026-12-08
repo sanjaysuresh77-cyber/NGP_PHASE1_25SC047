@@ -110,7 +110,9 @@ public class Main{
 	}
 }
 
-9.import java.util.*;
+9.LEAP YEAR:
+
+import java.util.*;
 public class Main{
 	public static void main(String[] args) {
 	    Scanner sc=new Scanner(System.in);
@@ -123,3 +125,23 @@ public class Main{
 	}
 }
 
+10.ELECTRICITY BILL:
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int bill1=1000;
+	    if(a>0 && a<=100)
+	    System.out.printf("Total Electricity Bill:"+ a*10);
+	    else if(a>100 && a<=200)
+	    System.out.printf("Total Electricity Bill:"+ (100*10 + ((a-100)*15)));
+	    else if(a>200 && a<=300)
+	    System.out.printf("Total Electricity Bill:"+ (100*10 + 1500 +((a-200)*20)));
+	    else
+	    System.out.printf("Total Electricity Bill:"+ a*25);
+	    
+	    sc.close();
+	}
+}
