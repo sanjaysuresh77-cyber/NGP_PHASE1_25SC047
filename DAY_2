@@ -77,5 +77,49 @@ public class Main{
 	}
 } 
 
-7.
+7.DIVISIBLITY OF A NUM:
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int rem=a%3;
+	    if(a%3==0)
+	    System.out.printf("DIVISIBLE BY 3");
+	    else
+	    System.out.printf("NOT DIVISIBLE BY 3 AND REMAINDER IS %d",rem);
+	    sc.close();
+	}
+}
+
+8.DIVISIBLE BY A OR B OR BOTH
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    if(a%3==0 && a%5==0)
+	    System.out.printf("HiHello");
+	    else if(a%5==0)
+	    System.out.printf("Hello");
+	    else if(a%3==0)
+	    System.out.printf("Hi");
+	    sc.close();
+	}
+}
+
+9.import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    if(a%400==0 || (a%4==0 && a%100!=0))
+	    System.out.printf("Leap Year");
+	    else 
+	    System.out.printf("Not a Leap Year");
+	    sc.close();
+	}
+}
 
