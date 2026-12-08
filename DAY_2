@@ -30,6 +30,7 @@ public class Main{
 
 
 4.CONDITIONAL STATEMENTS:
+
 import java.util.*;
 public class Main{
 	public static void main(String[] args) {
@@ -38,9 +39,43 @@ public class Main{
 	    if(a==0)
 	    System.out.print("Equal");
 	    else
-	     System.out.print("Not Equal");
+	    System.out.print("Not Equal");
+        sc.close();
 	}
 }
 
+5.FIND GREATER NUMBER:
 
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    int b=sc.nextInt();
+	    if(a>b)
+	    System.out.printf("%d is Greater",a);
+	    else
+	    System.out.printf("%d is Greater",b);
+	    sc.close();
+	}
+}
+
+6.POSITIVE OR NEGATIVE:
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    int a=sc.nextInt();
+	    if(a>0)
+	    System.out.printf("positive");
+	    else if(a<0)
+	    System.out.printf("Negative");
+	    else
+	    System.out.printf("Zero");
+	    sc.close();
+	}
+} 
+
+7.
 
