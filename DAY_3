@@ -186,3 +186,43 @@ public class Main{
     }
 }
 
+10.REVERSE A NUMBER:
+
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int count;
+        int val=0;
+        while(n!=0){
+            count=n%10;
+            val=val*1000+count;
+            n=n/10;
+        } 
+        System.out.println(val);
+    sc.close();    
+    }
+}
+
+11.OCCURENCE OF A SPECIFIC NUMBER:
+
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+        int count;
+        int co=0;
+        while(n!=0){
+            count=n%10; 
+            if(count==m)
+            co+=1;
+            n=n/10;
+        } 
+        System.out.println(co);
+    sc.close();    
+    }
+}
+
