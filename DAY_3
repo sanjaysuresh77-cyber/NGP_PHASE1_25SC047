@@ -115,3 +115,74 @@ public class Main{
     sc.close();    
     }
 }
+
+6.FACTORIAL OF A NUMBER:
+
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int fact=1;
+        
+        for (int i=1;i<=n;i++){
+           fact*=i;
+        }
+    System.out.println(fact);
+    sc.close();    
+    }
+}
+
+7.TABLE:
+
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int m=sc.nextInt();
+        int val;
+        for (int i=1;i<=n;i++){
+            val=i*m;
+        System.out.println(i + "*" + m + "=" + val);
+        }
+    sc.close();    
+    }
+}
+
+8.NO OF DIGITS:
+
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int count=0;
+        while(n!=0){
+             n=n/10;
+             count++;
+        }    
+        System.out.println(count);
+    sc.close();    
+    }
+}
+
+9.SUM OF DIGITS:
+
+import java.util.*;
+public class Main{
+    public static void main(String [] args){
+        Scanner sc=new Scanner(System.in);
+        int n=sc.nextInt();
+        int count;
+        int val=0;
+        while(n!=0){
+            count=n%10;
+            val=val+count;
+            n=n/10;
+        } 
+        System.out.println(val);
+    sc.close();    
+    }
+}
+
