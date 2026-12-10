@@ -1,0 +1,99 @@
+1.NUMBER OF PRIME DIGITS IN A NUMBER:
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int count=0;
+	    
+	    while(n!=0){
+	         int d=n%10;
+	         if(d==2 || d==3 || d==5 || d==7){
+	           count++;
+	        }
+	    n=n/10;     
+	    }
+		System.out.println(count);
+	}
+}
+
+2.PRIME NUMBER:
+
+import java.util.*;
+public class Main{
+	public static void main(String[] args) {
+	    Scanner sc= new Scanner(System.in);
+	    int n=sc.nextInt();
+	    int count=0;
+	    if(n<=1){
+	        return;
+	    }else{
+	        for(int i=2;i<n/2;i++){
+	            if(n%i==0){
+	                count++;
+	                break;
+	            }
+	        }
+	    }
+	    if(count==0){
+	      System.out.println(n+" is a Prime Number");
+	    }else{
+	         System.out.println(n+" is not a Prime Number");
+	    }
+	    sc.close();
+	}
+}
+
+3.PRINT PRIME NUMBERS:
+
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+
+        for (int n = a; n <= b; n++) {
+            int count = 0;
+
+            if (n <= 1)
+                continue;
+
+            for (int i = 2; i <= n / 2; i++) {
+                if (n % i == 0) {
+                    count++;
+                    break;
+                }
+            }
+            if (count == 0) {
+                System.out.print(n + " ");
+            }
+        }
+    }
+}
+
+4.PERFECT NUMBER:
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int sum=0;
+        int a = sc.nextInt();
+        for(int i=1;i<a;i++){
+            if(a%i==0){
+                sum+=i;
+            }
+        }
+         if(sum==a)   
+         System.out.println(a+ " is a perfect number") ; 
+         else
+         System.out.println(a + " is not a perfect number") ; 
+    }
+}
+
