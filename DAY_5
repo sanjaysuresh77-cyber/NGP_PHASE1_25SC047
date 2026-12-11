@@ -1,1 +1,229 @@
+ARRAY:-
+1
 
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+int n = sc.nextInt();
+int arr[] = new int[n];
+for(int i=0;i<n;i++){
+   arr[i] = sc.nextInt();
+}
+for(int i=0;i<n;i++){
+   System.out.println(arr[i]+" ");
+}
+}
+}
+
+
+op
+4
+5 5 5 5
+5 5 5 5
+
+2 SUM OF THE ARRAY
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+int n = sc.nextInt();
+int arr[] = new int[n];
+int sum=0;
+for(int i=0;i<n;i++){
+   arr[i] = sc.nextInt();
+}
+for(int i=0;i<n;i++){
+   sum=sum+arr[i];
+}
+System.out.print(sum);
+}
+}
+
+
+OP
+
+2
+5 4
+9
+
+
+3 PEINTING THE ODD AND EVEN COUNT IN ANA RRAY
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+int n = sc.nextInt();
+int arr[] = new int[n];
+int sum=0;
+int c=0;
+int v=0;
+for(int i=0;i<n;i++){
+   arr[i] = sc.nextInt();
+   if(arr[i]%2==0){
+       c++;
+   }
+   else{
+       v++;
+   }
+}
+System.out.print("ODD ELEMENTS  : "+v+"\nEVEN ELEMENTS : "+c);
+
+}
+}
+
+
+OP
+
+2
+4 5
+ODD ELEMENTS  : 1
+EVEN ELEMENTS : 1
+
+
+4 SWAPPING OF THE VALUES WITHOUT USING THIRD VARIABLE OR ANY ARITHMETIC OPERATOR:-
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+int n = sc.nextInt();
+int m=sc.nextInt();
+n=n^m;
+m=m^n;
+n=n^m;
+System.out.print("Swapped values:"+n+"n, "+m+"m.");
+}
+}
+
+
+OP
+
+2
+3
+Swapped values:3n, 2m
+
+ 4 SWAPPING THE ARRAY ELEMENTS
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+int n = sc.nextInt();
+int arr[]=new int[n];
+for(int i=0;i<n;i++){
+   arr[i]=sc.nextInt();
+}
+for(int i=n-1;i>=0;i--){
+   System.out.print(arr[i]);
+}
+}
+}
+
+
+OP
+
+2
+1 2
+2 1
+
+
+5 ADDING THE ELEMENT IN AN ARRAY THAT IS DIVISIBLE BY BOTH 3 AND 2 AND FINDING THE AVERAGE OF THE SUM BY THE COUNTING THE LENGTH OF THE ARRAY
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+int n = sc.nextInt();
+int c=0;
+int sum=0;
+int arr[]=new int[n];
+for(int i=0;i<n;i++){
+   arr[i]=sc.nextInt();
+   if(arr[i]%2==0 && arr[i]%3==0){
+       c++;
+       sum=sum+arr[i];
+   }
+}
+System.out.print(sum/c);
+}
+}
+
+
+OP
+2
+6
+18
+12
+
+
+6 swapping the number using while loop
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+int n = sc.nextInt();
+int c=0;
+int sum=0;
+int arr[]=new int[n];
+for(int i=0;i<n;i++){
+   arr[i]=sc.nextInt();
+}
+int s=0;
+int e=n-1;
+while(s<e){
+   int temp=arr[s];
+   arr[s]=arr[e];
+   arr[e]=temp;
+   s++;
+   e--;
+}
+for(int i=0;i<n;i++){
+System.out.print(arr[i]+" ");
+}
+sc.close();
+}
+}
+
+
+6 SEARCHING THE ELEMENT IN AN ARRAY
+
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+   Scanner sc=new Scanner(System.in);
+int n = sc.nextInt();
+int c=0;
+int sum=0;
+int arr[]=new int[n];
+for(int i=0;i<n;i++){
+   arr[i]=sc.nextInt();
+}
+int s=sc.nextInt();
+for(int i=0;i<n;i++){
+   if(s==arr[i]){
+       System.out.print("found");
+   }
+}
+
+sc.close();
+}
+}
+
+
+OP
+
+3
+1 2 3
+3
+found
