@@ -133,6 +133,91 @@ public class Main
 }
 
 
+8.DUPLICATE ELEMENTS:
+
+ import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s=sc.nextLine();
+	    int arr[]=new int[256];
+	    for(char ch:s.toCharArray())
+	    {
+	        arr[ch]++;
+	    } 
+	    for(int i=0;i<256;i++){
+	        if(arr[i]>1)
+	        System.out.print((char)(i));
+	    }
+    	sc.close();
+	}
+}
+
+
+9.UNIQUE ELEMENTS:
+
+ import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s=sc.nextLine();
+	    int arr[]=new int[256];
+	    for(char ch:s.toCharArray())
+	    {
+	        arr[ch]++;
+	    } 
+	    for(int i=0;i<256;i++){
+	        if(arr[i]==1)
+	        System.out.print((char)(i));
+	    }
+    	sc.close();
+	}
+}
+
+10.LETTER WITH FREQUENCY:
+
+ import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s=sc.nextLine();
+	    int arr[]=new int[256];
+	    for(char ch:s.toCharArray())
+	    {
+	        arr[ch]++;
+	    } 
+	    for(int i=0;i<256;i++){
+	        if(arr[i]>0)
+	        System.out.println((char)(i)+ " : " +arr[i]);
+	    }
+    	sc.close();
+	}
+}
+
+11.PALINDROME OF STRINGS:
+
+ import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Scanner sc=new Scanner(System.in);
+	    String s=sc.nextLine();
+	    String rev= "";
+	    for(char ch:s.toCharArray())
+	    {
+	       rev=ch+rev;
+	    }
+	    if(rev.equals(s)){
+	        System.out.print("palindrome");
+	    }else{
+	        System.out.print("not a palindrome");
+	    }
+    	sc.close();
+	}
+}
 
 
 
