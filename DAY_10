@@ -1,0 +1,129 @@
+MULTILEVEL INHERITANCE:
+
+import java.util.*;
+
+class GF{
+    void gen1(){
+        System.out.println("Good");
+    }
+    
+}
+class Father extends GF{
+    void gen2(){
+        System.out.println("Bad");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println("Ugly");
+    }
+}
+class Main{
+    public static void main(String []args){
+        System.out.println("Son prop: ");
+        
+        Son s=new Son();
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("Father prop:");
+        Father f=new Father();
+        f.gen1();
+        f.gen2();
+        System.out.println("GF prop: ");
+       
+        GF g=new GF();
+        f.gen1();
+        
+    }
+}
+
+
+2. HIERARCHICAL INHERITANCE:
+
+import java.util.*;
+
+class GF{
+    void gen1(){
+        System.out.println("Good");
+    }
+    
+}
+class Father extends GF{
+    void gen2(){
+        System.out.println("Bad");
+    }
+}
+class Son extends Father{
+    
+    void gen3(){
+        System.out.println("Ugly");
+    }
+}
+class Main{
+    public static void main(String []args){
+        System.out.println("Son prop: ");
+        
+        Son s=new Son();
+        s.gen1();
+        s.gen3();
+        System.out.println("Father prop:");
+        Father f=new Father();
+        f.gen1();
+        f.gen2();
+        System.out.println("GF prop: ");
+       
+        GF g=new GF();
+        g.gen1();
+    }
+}
+
+3. HYBRID INHERITANCE:
+
+import java.util.*;
+
+class GF{
+    void gen1(){
+        System.out.println("Good");
+    }
+    
+}
+class Father extends GF{
+    void gen2(){
+        System.out.println("Bad");
+    }
+}
+class Son extends Father{
+    
+    void gen3(){
+        System.out.println("Ugly");
+    }
+}
+class Mother extends Father{
+    
+    void gen4(){
+        System.out.println("Best");
+    }
+}
+class Main{
+    public static void main(String []args){
+        System.out.println("Son prop: ");
+        
+        Son s=new Son();
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("Father prop:");
+        Father f=new Father();
+        f.gen1();
+        f.gen2();
+        
+        System.out.println("GF prop: ");
+        GF g=new GF();
+        g.gen1();
+        System.out.println("Mother prop: ");
+        Mother m=new Mother();
+        m.gen2();
+        m.gen4();
+    }
+}
