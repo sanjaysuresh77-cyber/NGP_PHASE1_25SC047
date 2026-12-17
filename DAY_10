@@ -178,3 +178,48 @@ class Main {
         f.display();
     }
 }
+
+9.ACCESS MODIFIER:
+class BankAccount{
+    private String AccountHolder;
+    private double Balance;
+    BankAccount(String name,double Balance){
+        this.AccountHolder=name;
+        if(Balance>=0)
+        this.Balance=Balance;
+        
+    }
+    public String getAccountHolder(){
+        return AccountHolder;
+    }
+    public double getBalance(){
+        return Balance;
+    }
+    public void deposit(double amt){
+        if(amt>0){
+            Balance+=amt;
+            System.out.println("Amount deposited!");
+        }else{
+            System.out.println("Invalid Deposit Amount!");
+        }
+    }
+    public void withdraw(double amt){
+        if(amt>0 && amt<=Balance){
+            Balance=Balance-amt;
+            System.out.println("Withdrawal Successful!");
+        }else{
+            System.out.println("Insufficient Balance!");
+        }
+    }
+}
+class Main{
+    public static void main(String [] args){
+        BankAccount obj=new BankAccount("sanjay",5000);
+        System.out.println(obj.getAccountHolder());
+        System.out.println("Current Balance: "+ obj.getBalance());
+        obj.deposit(2000);
+        System.out.println("Balance After Deposit: "+obj.getBalance());
+        obj.withdraw(1500);
+        System.out.println("Balance After withdrawal: "+ obj.getBalance());
+    }
+}
