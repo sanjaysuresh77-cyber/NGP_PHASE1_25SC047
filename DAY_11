@@ -1,1 +1,199 @@
+POLYMORPHISM:
+
+import java.util.*;
+class Main{
+    void add(int a,int b){
+        System.out.println(a+b);
+    }
+    void add(int a,int b,int c){
+        System.out.println(a+b+c);
+    }
+    public static void main(String []args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        int b=sc.nextInt();
+        int c=sc.nextInt();
+        Main m=new Main();
+        m.add(a,b);
+        m.add(a,b,c);
+    }
+}
+
+2.POLYMORPHISM USING DIFFERENT PARAMETERS:
+
+import java.util.*;
+class Main{
+    void display(int a,float b){
+        System.out.println(a+" "+b);
+    }
+    void display(double c,char s){
+        System.out.println(s+" "+c);
+    }
+    public static void main(String []args){
+        Scanner sc=new Scanner(System.in);
+        int a=sc.nextInt();
+        float b=sc.nextFloat();
+        double c=sc.nextDouble();
+        char s=sc.next().charAt(0);
+        Main m=new Main();
+        m.display(a,b);
+        m.display(c,s);
+    }
+}
+
+3.STUDENT DETAILS USING POLYMORPHISM:
+
+
+import java.util.*;
+
+class Student {
+
+    String studentName;
+    int registerNumber;
+
+    Student(String name, int reg) {
+        studentName = name;
+        registerNumber = reg;
+    }
+
+    int calculateTotal(int m1, int m2) {
+        return m1 + m2;
+    }
+
+    int calculateTotal(int m1, int m2, int m3) {
+        return m1 + m2 + m3;
+    }
+
+    int calculateTotal(int m1, int m2, int m3, int m4) {
+        return m1 + m2 + m3 + m4;
+    }
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter student name: ");
+        String name = sc.nextLine();
+
+        System.out.print("Enter register number: ");
+        int reg = sc.nextInt();
+
+        Student s = new Student(name, reg);
+
+        System.out.print("Enter number of subjects: ");
+        int n = sc.nextInt();
+
+        int total = 0;
+
+        if(n == 2) {
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            total = s.calculateTotal(m1, m2);
+        }
+        else if(n == 3) {
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            total = s.calculateTotal(m1, m2, m3);
+        }
+        else if(n == 4) {
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            int m4 = sc.nextInt();
+            total = s.calculateTotal(m1, m2, m3, m4);
+        }
+        else {
+            System.out.println("Invalid number of subjects");
+            return;
+        }
+
+        System.out.println("Student Name: " + s.studentName);
+        System.out.println("Register Number: " + s.registerNumber);
+        System.out.println("Total Marks: " + total);
+    }
+}
+
+3,USING METHOD OVERLOADING:
+class Payment{
+    void pay(){
+        System.out.println("PIN required");
+    }
+}
+class gpay extends Payment{
+    void pay(){
+        System.out.println("Card No required");
+    }
+}
+class creditCard extends Payment{
+    void pay(){
+        System.out.println("Card details required");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Payment p=new gpay();
+        p.pay();
+        Payment s=new creditCard();
+        s.pay();
+        Payment c=new Payment();
+        c.pay();
+    }
+}
+
+
+4.
+
+import java.util.*;
+class Shape{
+   void CalculateArea(){
+        System.out.println(".");
+        
+    }
+}
+class circle extends Shape{
+    void CalculateArea(int r){
+        System.out.println("Area of Circle: "+(3.14*r*r)+"sq.units");
+    }
+}
+class rec extends Shape{
+    void CalculateArea(int l,int b){
+        System.out.println("Area of Rectangle: "+(l*b)+ "sq.units");
+    }
+}
+class tri extends Shape{
+    void CalculateArea(int l,int b,int h){
+        System.out.println("Area of Triangle: "+(0.5*b*h)+ "sq.units");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+       Scanner sc = new Scanner(System.in);
+       System.out.print("ENTER RADIUS:");
+       int r=sc.nextInt();
+       
+       System.out.print("ENTER LENGTH:");
+       int l=sc.nextInt();
+       
+       System.out.print("ENTER BREADTH:");
+       int b=sc.nextInt();
+       
+       System.out.print("ENTER HEIGHT:");
+       int h=sc.nextInt();
+       
+       System.out.println("\n********AREA OF SHAPES**********\n");
+       
+       circle c=new circle();
+       c.CalculateArea(r);
+       rec re=new rec();
+       re.CalculateArea(l,b);
+       tri t=new tri();
+       t.CalculateArea(l,b,h);
+       
+       System.out.println("\n**********************************");
+
+    }
+}
+
+
 
