@@ -6,7 +6,7 @@ class GF{
     void gen1(){
         System.out.println("Good");
     }
-    
+     
 }
 class Father extends GF{
     void gen2(){
