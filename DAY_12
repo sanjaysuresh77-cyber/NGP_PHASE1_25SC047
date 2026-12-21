@@ -1,1 +1,159 @@
+1.
 
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList obj=new ArrayList();
+        obj.add(1);
+        obj.add(100);
+        obj.add(1111);
+        obj.add("Sanjay");
+        obj.add('s');
+        System.out.println(obj);
+        
+    }
+}
+
+2.
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList <String> obj=new ArrayList<String>();
+        obj.add("jay");
+        obj.add("sanju");
+        obj.add("good");
+        obj.add("Sanjay");
+        obj.add("san");
+        System.out.println(obj);
+        
+    }
+}
+
+3.
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList <String> obj=new ArrayList<String>();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n = sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.next());
+        
+        System.out.println(obj);
+        obj.add(1,"sanju");
+        System.out.println(obj);
+    }
+}
+
+4. 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList <String> obj=new ArrayList<String>();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n = sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.next());
+        
+        System.out.println(obj);
+        obj.set(1,"sanju");
+        System.out.println(obj);
+        obj.remove(3);
+        System.out.println(obj);
+    }
+}
+
+5.
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        ArrayList <String> obj=new ArrayList<String>();
+        Scanner sc=new Scanner(System.in);
+        int i,n;
+        n = sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.next());
+        
+        System.out.println(obj);
+        obj.set(1,"san");
+        System.out.println(obj);
+       
+        System.out.println(obj.contains("Sanju"));
+        obj.clear();
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());
+    }
+}
+
+6.Linked List 
+
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        LinkedList obj=new LinkedList();
+        obj.add(1);
+        obj.add(2);
+        obj.add(3);
+        obj.add(4);
+        obj.add(5);
+        System.out.println("Adding elements to the list: \n"+ obj);
+        System.out.println(" ");
+        
+        obj.addFirst(0);
+        System.out.println("Adding a element in First: \n"+obj);
+        System.out.println(" ");
+        
+        obj.addLast(6);
+        System.out.println("Adding a element in Last: \n"+obj);
+        System.out.println(" ");
+        
+        System.out.println("Getting element using Index value: \n"+obj.get(0));
+        System.out.println(" ");
+        
+        System.out.println("Getting First element: \n"+obj.getFirst());
+        System.out.println(" ");
+        
+        System.out.println("Getting First element: \n"+obj.getLast());
+        System.out.println(" ");
+        
+        obj.set(0, 100);
+        System.out.println("Changing First element: \n"+obj);
+        System.out.println(" ");
+        
+        obj.remove(0);
+        System.out.println("Removing elements using Index Value: \n"+obj);
+        System.out.println(" ");
+        
+        obj.removeFirst();
+        System.out.println("Removing First element: \n"+obj);
+        System.out.println(" ");
+        
+        
+        obj.removeLast();
+        System.out.println("Removing First element: \n"+obj);
+        System.out.println(" ");
+        
+        System.out.println("Checking whether the list contains the element: \n"+obj.contains(6));
+        System.out.println(" ");
+        
+        System.out.println("size of the list: \n"+obj.size());
+        System.out.println(" ");
+        
+        obj.clear();
+        System.out.println("Removing every element from the list: \n"+obj);
+        System.out.println(" ");
+        
+        System.out.println("Checking if list is empty: \n"+obj.isEmpty());
+        System.out.println(" ");
+        
+        
+        
+    }
+    
+}
