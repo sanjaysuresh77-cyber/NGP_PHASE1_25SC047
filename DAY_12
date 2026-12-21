@@ -1,4 +1,4 @@
-1.
+1.ArrayList
 
 import java.util.*;
 class Main{
@@ -14,7 +14,7 @@ class Main{
     }
 }
 
-2.
+2.ArrayList
 
 import java.util.*;
 class Main{
@@ -30,7 +30,7 @@ class Main{
     }
 }
 
-3.
+3.ArrayList
 
 import java.util.*;
 class Main{
@@ -48,7 +48,7 @@ class Main{
     }
 }
 
-4. 
+4. ArrayList
 
 import java.util.*;
 class Main{
@@ -68,7 +68,7 @@ class Main{
     }
 }
 
-5.
+5.ArrayList
 
 import java.util.*;
 class Main{
@@ -158,7 +158,7 @@ class Main{
     
 }
 
-7.
+7.ArrayList
 
 import java.util.*;
 class Student{
@@ -185,7 +185,7 @@ class Student{
     }
 }
 
-8.
+8. ArrayList
 
 import java.util.*;
 class Shopping{
@@ -230,3 +230,56 @@ class Shopping{
          
     }
 }
+
+9.STACK:
+
+import java.util.*;
+public class Main
+{
+	public static void main(String[] args) {
+	    Stack<Integer> st = new Stack<>(); 
+        st.push(10);
+        st.push(20);
+        st.push(30);
+        
+		System.out.println("\nPusing elements into the Stack: \n"+st);
+		
+		st.pop();
+		System.out.println("\nPops the last element: \n"+st);
+		
+		st.peek(); 
+		System.out.println("\nReturns the top element without removing: \n"+st);
+		
+		System.out.println("\nChecks whether the stack is empty:\n"+st.empty());
+		
+		System.out.println("\nReturns the position of an element: \n"+st.search(10));
+		
+		st.add(40);
+	    System.out.println("\nPushes an element into the Stack: \n"+st);
+	    
+	    System.out.println("\nReturns the element at the specified index: \n"+st.get(1));
+	    
+	    st.set(1, 100);
+	    System.out.println("\nUpdates an element: \n"+st);
+	    
+	    System.out.println("\nChecks whether the element exist in the Stack: \n"+st.contains(100));
+	    
+	    st.remove(1); 
+	    System.out.println("\nRemoves the element in the specified index: \n"+st);
+	    
+	    st.remove(Integer.valueOf(40));
+	    System.out.println("\nRemoves the element: \n"+st);
+	    
+	    st.clear();
+	    System.out.println("\nRemoves every elements: \n"+st);
+	    
+	    System.out.println("\nReturns the size of the Stack: \n"+st.size());
+	    
+	    System.out.println("\nChecks whetherthe Stack is empty:\n "+st.isEmpty());
+	    
+	   // System.out.println(firstElement());
+		
+		
+	}
+}
+
