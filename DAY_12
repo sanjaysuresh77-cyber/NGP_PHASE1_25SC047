@@ -184,3 +184,49 @@ class Student{
         System.out.println("Average Marks= "+avg);
     }
 }
+
+8.
+
+import java.util.*;
+class Shopping{
+    public static void main (String[] args) {
+        ArrayList <Integer>obj=new ArrayList();
+   
+        Scanner sc =new Scanner(System.in);
+        int n=5,s;
+        System.out.println("Enter Price of each Product : ");
+        for(int i=0;i<n;i++)
+         obj.add(sc.nextInt());
+        int tot=0;
+        
+         System.out.println("------Product Prices------");
+        for(int price:obj){
+            
+           
+            System.out.println(price+" ");
+            tot+=price;
+        }
+        System.out.println("\nTotal Bill: Rs."+tot);
+        System.out.println();
+        if(tot<1000){
+            System.out.println("No Discount");
+            System.out.println("Final Bill      : Rs."+tot);
+        }else if(tot>=1000 && tot<3000){
+            System.out.println("Discount        : 10%");
+            int dis=tot*10/100;
+            System.out.println("Discounted Price: Rs."+dis);
+            System.out.println("Final Bill      : Rs."+(tot-dis));
+        }else if(tot>=3000 && tot<5000){
+            System.out.println("Discount        : 15%");
+            int dis=tot*15/100;
+            System.out.println("Discounted Price: Rs."+dis);
+            System.out.println("Final Bill      : Rs."+(tot-dis));
+        }else{
+            System.out.println("Discount        : 20%");
+            int dis=tot*20/100;
+            System.out.println("Discounted Price: Rs."+dis);
+            System.out.println("Final Bill      : Rs."+(tot-dis));
+        }
+         
+    }
+}
