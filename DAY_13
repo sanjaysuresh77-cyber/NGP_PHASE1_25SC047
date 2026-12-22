@@ -151,14 +151,50 @@ class Main{
         
         System.out.println("\nReturns a view of elements within the specified range\n"+hs.subSet(100, 300));
         
-        
-        
          hs.retainAll(hs2);
         System.out.println("\nRetaining every element to the TreeSet\n"+hs);
         
         hs.removeAll(hs2);
         System.out.println("\nRemoving every element from the TreeSet\n"+hs);
-           
- 
+
+    }
+}
+
+4.QUEUE:
+
+import java.util.*;
+class Main{
+    public static void main(String []args){
+       Queue<Integer> q = new LinkedList<>();
+       
+       q.add(100);
+       q.add(200);
+       q.add(300);
+       System.out.println("Adding elements to the queue\n"+q);
+
+       q.offer(10);
+       q.offer(20);
+       q.offer(30);
+       System.out.println("\nInserts elements to the queue\n"+q);
+       
+       System.out.println("\nRemoves and returns the first element from the queue\n"+ q.remove());
+       
+       System.out.println("\nRemoves and returns the first element\n"+q.poll());
+       
+       System.out.println("\nReturns to the first element without removing it\n"+q.element());
+       
+       System.out.println("\nReturns the first element without removing it\n"+q.peek());
+       
+       System.out.println("\nReturns the size of the queue\n"+q.size());
+       
+       System.out.println("\nChecks whether the queue is empty\n"+q.isEmpty());
+       
+       System.out.println("\nChecks whether the specified element is present in the queue\n"+q.contains(20));
+       
+       System.out.println("\nRemoveing all elements from the queue");
+       q.clear();
+       System.out.println(q);
+       
+       
     }
 }
