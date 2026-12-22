@@ -88,3 +88,77 @@ class Main{
  
     }
 }
+
+3.TREE SET:
+
+import java.util.*;
+class Main{
+    public static void main(String []args){
+        TreeSet<Integer> hs = new TreeSet();
+        // hs.add(10);
+        // hs.add(20);
+        // hs.add(30);
+        
+        Scanner sc=new Scanner(System.in);
+        
+        int n=sc.nextInt();
+        
+        for(int i=0;i<n;i++)
+        hs.add(sc.nextInt());
+        System.out.println("\nAdding elements to the TreeSet\n" +hs);
+        
+        hs.remove(10);
+        System.out.println("\nRemoving an element to the TreeSet\n"+hs);
+        
+        System.out.println("\nChecking whether the element exists\n"+hs.contains(20));
+        
+        System.out.println("\nPrints the size of the TreeSet\n"+hs.size());
+        
+        System.out.println("\nChecking whether the set empty\n"+hs.isEmpty());
+        
+        hs.clear();
+        System.out.println("\nClearing every elements in the set\n"+hs);
+        
+        TreeSet<Integer> hs2 = new TreeSet<>();
+        hs2.add(200);
+        hs2.add(300);
+        hs2.add(100);
+        hs.addAll(hs2);
+        
+        System.out.println("\nAdding elements using a new TreeSet\n"+hs);
+
+        Iterator<Integer> it = hs.iterator();
+        System.out.println("\nIterated element ");
+        while(it.hasNext()){
+            System.out.println(it.next());
+        }
+        
+        System.out.println("\nReturns the first element \n"+hs.first());
+        
+        System.out.println("\nReturns the last element \n"+hs.last());
+        
+        System.out.println("\nreturns the value greater than the provided value\n"+hs.higher(200));
+        
+        System.out.println("\nreturns the value greater than the provided value\n"+hs.lower(200));
+        
+        System.out.println("\nround a decimal number UP to the nearest integer\n"+hs.ceiling(200));
+        
+        System.out.println("\nround a number DOWN to the nearest intege\n"+hs.floor(300));
+        
+        System.out.println("\nremove and return the last element of a collection\n"+hs.pollLast());
+        
+        System.out.println("\nreturn a set in reverse (descending) order\n"+hs.descendingSet());
+        
+        System.out.println("\nReturns a view of elements within the specified range\n"+hs.subSet(100, 300));
+        
+        
+        
+         hs.retainAll(hs2);
+        System.out.println("\nRetaining every element to the TreeSet\n"+hs);
+        
+        hs.removeAll(hs2);
+        System.out.println("\nRemoving every element from the TreeSet\n"+hs);
+           
+ 
+    }
+}
