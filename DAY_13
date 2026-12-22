@@ -1,0 +1,90 @@
+1.HASHSET:
+
+import java.util.*;
+class Main{
+    public static void main(String []args){
+        HashSet<Integer> hs = new HashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        System.out.println("\nAdding elements to the HashSet\n" +hs);
+        
+        hs.remove(10);
+        System.out.println("\nRemoving an element to the HashSet\n"+hs);
+        
+        System.out.println("\nChecking whether the element exists\n"+hs.contains(20));
+        
+        System.out.println("\nPrints the size of the HashSet\n"+hs.size());
+        
+        System.out.println("\nChecking whether the set empty\n"+hs.isEmpty());
+        
+        hs.clear();
+        System.out.println("\nClearing every elements in the set\n"+hs);
+        
+        HashSet<Integer> hs2 = new HashSet<>();
+        hs2.add(200);
+        hs2.add(300);
+        hs.addAll(hs2);
+        
+        System.out.println("\nAdding elements using a new HashSet\n"+hs);
+
+        Iterator<Integer> it = hs.iterator();
+        System.out.println("\nIterated element ");
+        while(it.hasNext()){
+            System.out.println(it.next());
+        }
+        
+        hs.removeAll(hs2);
+        System.out.println("\nRemoving every element from the HashSet\n"+hs);
+        
+        hs.retainAll(hs2);
+        System.out.println("\nRetaining every element to the HashSet\n"+hs);
+     
+    }
+}
+
+
+2.LINKED HASHSET:
+
+import java.util.*;
+class Main{
+    public static void main(String []args){
+        LinkedHashSet<Integer> hs = new LinkedHashSet();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        System.out.println("\nAdding elements to the HashSet\n" +hs);
+        
+        hs.remove(10);
+        System.out.println("\nRemoving an element to the HashSet\n"+hs);
+        
+        System.out.println("\nChecking whether the element exists\n"+hs.contains(20));
+        
+        System.out.println("\nPrints the size of the HashSet\n"+hs.size());
+        
+        System.out.println("\nChecking whether the set empty\n"+hs.isEmpty());
+        
+        hs.clear();
+        System.out.println("\nClearing every elements in the set\n"+hs);
+        
+        LinkedHashSet<Integer> hs2 = new LinkedHashSet<>();
+        hs2.add(200);
+        hs2.add(300);
+        hs.addAll(hs2);
+        
+        System.out.println("\nAdding elements using a new HashSet\n"+hs);
+
+        Iterator<Integer> it = hs.iterator();
+        System.out.println("\nIterated element ");
+        while(it.hasNext()){
+            System.out.println(it.next());
+        }
+        
+        hs.removeAll(hs2);
+        System.out.println("\nRemoving every element from the HashSet\n"+hs);
+        
+        hs.retainAll(hs2);
+        System.out.println("\nRetaining every element to the HashSet\n"+hs);
+ 
+    }
+}
