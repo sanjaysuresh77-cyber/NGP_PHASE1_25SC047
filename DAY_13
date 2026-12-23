@@ -267,3 +267,98 @@ class Main {
         System.out.println("\nclear all elements in the queue: " + dq);
     }
 }
+
+7.ARRAY DEQEUE:
+
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+
+        ArrayDeque<Integer> ad = new ArrayDeque<>();
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter number of elements: ");
+        int n = sc.nextInt();
+
+        for (int i = 0; i < n; i++) {
+            ad.add(sc.nextInt());
+        }
+
+        System.out.println("Initial Deque: " + ad);
+
+        ad.offer(40);
+        System.out.println("\nInserts element at last: " + ad);
+
+        ad.addFirst(5);
+        System.out.println("\nInserts element at front: " + ad);
+
+        ad.addLast(50);
+        System.out.println("\nInserts element at last: " + ad);
+
+        ad.offerFirst(1);
+        System.out.println("\nInserts element at front: " + ad);
+
+        ad.offerLast(60);
+        System.out.println("\nInserts element at last: " + ad);
+
+        System.out.println("\nReturns first element: " + ad.getFirst());
+
+        System.out.println("\nReturns last element: " + ad.getLast());
+
+        System.out.println("\nReturns first element without removing: " + ad.peek());
+
+        System.out.println("\nReturns first element without removing: " + ad.peekFirst());
+
+        System.out.println("\nReturns last element without removing: " + ad.peekLast());
+
+        System.out.println("\nChecks whether 20 is present: " + ad.contains(20));
+
+        System.out.println("\nReturns number of elements: " + ad.size());
+
+        System.out.println("\nChecks whether deque is empty: " + ad.isEmpty());
+
+        System.out.println("\nRemoves first element: " + ad.remove());
+
+        System.out.println("\nRemoves first element: " + ad.poll());
+
+        System.out.println("\nRemoves first element: " + ad.removeFirst());
+
+        System.out.println("\nRemoves last element: " + ad.removeLast());
+
+        System.out.println("\nRemoves first element: " + ad.pollFirst());
+
+        System.out.println("\nRemoves last element: " + ad.pollLast());
+
+        ad.push(100);
+        System.out.println("\nInserts element at front: " + ad);
+
+        System.out.println("\nRemoves first element: " + ad.pop());
+
+        System.out.print("\nTraverses from first to last: ");
+        Iterator<Integer> it = ad.iterator();
+
+        while (it.hasNext()) {
+            System.out.print(it.next() + " ");
+        }
+
+        System.out.println();
+
+        System.out.print("\nTraverses from last to first: ");
+        Iterator<Integer> it2 = ad.descendingIterator();
+
+        while (it2.hasNext()) {
+            System.out.print(it2.next() + " ");
+        }
+
+        System.out.println();
+
+        Object[] arr = ad.toArray();
+        System.out.println("\nConverts deque into array: " + Arrays.toString(arr));
+
+        ad.clear();
+        System.out.println("\nRemoves all elements: " + ad);
+    }
+}
+
