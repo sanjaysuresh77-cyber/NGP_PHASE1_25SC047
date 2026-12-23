@@ -198,3 +198,72 @@ class Main{
        
     }
 }
+
+
+5.DEQUEUE,./ 
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Deque<Integer> dq = new ArrayDeque<>();
+        dq.addFirst(20);
+        dq.addFirst(10);
+        System.out.println("\nInserting the element at front: " + dq);
+        dq.addLast(30);
+        System.out.println("\nInserting the element at last: " + dq);
+        dq.offerFirst(5);
+        System.out.println("\nUsing Offer to insert the element at front: " + dq);
+        dq.offerLast(40);
+        System.out.println("\nUsing Offer to insert the element at last: " + dq);
+        System.out.println("\nRemoving the first element: " + dq.removeFirst());
+        System.out.println("\nRemoving the last element: " + dq.removeLast());
+        System.out.println("\nUsing poll to remove the element at front: " + dq.pollFirst());
+        System.out.println("\nUsing poll to remove the element at last: " + dq.pollLast());
+        System.out.println("\nGet  the first element: " + dq.getFirst());
+        System.out.println("\nGet  the last element: " + dq.getLast());
+        System.out.println("\nWithout removing print the top element: " + dq.peekFirst());
+        System.out.println("\nWithout removing print the last element: " + dq.peekLast());
+        dq.push(100);
+        System.out.println("\nAdding the element in end: " + dq);
+        System.out.println("\nRemoving the element: " + dq.pop());
+        System.out.println("\nChecks the elementis present or not: " + dq.contains(30));
+        System.out.println("\nSize of the queue: " + dq.size());
+        System.out.println("\nChecks the queue is empty or not: " + dq.isEmpty());
+        dq.clear();
+        System.out.println("\nclear all elements in the queue: " + dq);
+    }
+}
+
+6. PRIORITY QUEUE:
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        Deque<Integer> dq = new ArrayDeque<>();
+        dq.addFirst(20);
+        dq.addFirst(10);
+        System.out.println("\nInserting the element at front: " + dq);
+        dq.addLast(30);
+        System.out.println("\nInserting the element at last: " + dq);
+        dq.offerFirst(5);
+        System.out.println("\nUsing Offer to insert the element at front: " + dq);
+        dq.offerLast(40);
+        System.out.println("\nUsing Offer to insert the element at last: " + dq);
+        System.out.println("\nRemoving the first element: " + dq.removeFirst());
+        System.out.println("Removing the last element: " + dq.removeLast());
+        System.out.println("\nUsing poll to remove the element at front: " + dq.pollFirst());
+        System.out.println("\nUsing poll to remove the element at last: " + dq.pollLast());
+        System.out.println("\nGet  the first element: " + dq.getFirst());
+        System.out.println("\nGet  the last element: " + dq.getLast());
+        System.out.println("\nWithout removing print the top element: " + dq.peekFirst());
+        System.out.println("\nWithout removing print the last element: " + dq.peekLast());
+        dq.push(100);
+        System.out.println("\nAdding the element in end: " + dq);
+        System.out.println("\nRemoving the element: " + dq.pop());
+        System.out.println("\nChecks the elementis present or not: " + dq.contains(30));
+        System.out.println("\nSize of the queue: " + dq.size());
+        System.out.println("\nChecks the queue is empty or not: " + dq.isEmpty());
+        dq.clear();
+        System.out.println("\nclear all elements in the queue: " + dq);
+    }
+}
