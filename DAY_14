@@ -112,4 +112,50 @@ class Main {
     }
 }
 
+7. NUMBER OF DIGITS USING RECURSION:
 
+import java.util.*;
+
+class Main {
+    static int sum(int n) {
+         if (n == 0)
+             return 0;
+
+        int c=0;
+        while(n>0){
+            n=n/10;
+            c++;
+        }
+        return c;
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+
+        System.out.println(sum(n));
+    }
+} 
+
+
+8.POWER USING RECURSION:
+
+import java.util.*;
+
+class Main {
+    static int sum(int n,int m) {
+         if (n == 0)
+             return 0;
+
+        int s = sum(n - 1,m);
+        return (int)Math.pow(n,m);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int m = sc.nextInt();
+        int n = sc.nextInt();
+
+        System.out.println(sum(n,m));
+    }
+} 
