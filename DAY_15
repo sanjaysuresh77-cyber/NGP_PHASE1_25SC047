@@ -97,21 +97,19 @@ public class Main {
 
 
 import java.util.*;
-
 public class Main {
-
     static int mcz(int a[], int n, int m,int fm) {
         if(n==a.length)
         return fm;
-        if(a[n]==0)
-        m++;
+        if(a[n]==0){
+            m++;
+            if(m>fm)
+            fm=m;
+        }
         else
         m=0;
-        if(m>fm)
-        fm=m;
         return mcz(a,n+1,m,fm);
     }
-
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
@@ -119,9 +117,7 @@ public class Main {
         for (int i = 0; i < n; i++) {
             a[i] = sc.nextInt();
         }
-        
         System.out.println(mcz(a,0,0,0));
-
     }
 }
 
